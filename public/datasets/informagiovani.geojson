@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "CODICE_VIA": "5103", "Nome Sede": "Informagiovani", "Indirizzo": "Piazzale Cantore", "numero civico": "14", "orari": "- martedì e mercoledì 14-18 - giovedì 16-18- online: - lunedì e mercoledì 14-18", "E-mail": "informagiovani@comune.milano.it", "telefono": "Tel. 02 884.68391", "link utile": "https://www.comune.milano.it/web/informagiovani/servizi", "Mezzi pubblici": "Metropolitana Linea 2, fermate Sant'Agostino o Porta Genova, con i tram 2, 9, 14, e con gli autobus 58, 60, 61, 68, 74, 94.", "Municipio": "4", "ID_NIL": "44", "NIL": "PORTA TICINESE - CONCHETTA", "Location": "(45.45573561728283, 9.173004171356677)", "LONG_WGS84": 9.173004171356677, "LAT_WGS84": 45.455735617282834 }, "geometry": { "type": "Point", "coordinates": [ 9.173004171356677, 45.455735617282834 ] } }
+]
+}

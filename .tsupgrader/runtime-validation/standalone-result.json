@@ -1,0 +1,28 @@
+{
+  "planHash": "1feee125ae148765d9e79fb15b0eaa318eb10ad8f3eb90317daba21c8cf01993",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-05T17:36:22.9728232Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": false,
+    "setupDurationMs": 17477,
+    "setupFailureOutput": "setup step 0 \u0027npm\u0027 failed (exit=-4082, timedOut=False)\r\nnpm error code EBUSY\r\nnpm error syscall rmdir\r\nnpm error path C:\\Federico\\Progetti\\airmap-italia-gis\\node_modules\\sass-embedded-win32-x64\\dart-sass\\src\r\nnpm error errno -4082\r\nnpm error EBUSY: resource busy or locked, rmdir \u0027C:\\Federico\\Progetti\\airmap-italia-gis\\node_modules\\sass-embedded-win32-x64\\dart-sass\\src\u0027\r\nnpm error A complete log of this run can be found in: C:\\Users\\fcrolett\\AppData\\Local\\npm-cache\\_logs\\2026-11-05T17_36_08_279Z-debug-0.log\r\n",
+    "assertions": [],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\nvm4w\\nodejs\\npm.CMD",
+        "args": [
+          "ci",
+          "--legacy-peer-deps"
+        ],
+        "cwd": "C:\\Federico\\Progetti\\airmap-italia-gis",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

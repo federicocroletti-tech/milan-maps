@@ -1,0 +1,90 @@
+<mat-drawer-container class="map-page" autosize>
+  <mat-drawer
+    class="detail-drawer"
+    position="end"
+    mode="over"
+    [opened]="hasSelectedArea()"
+    (closedStart)="closeDetails()"
+  >
+    <app-area-detail-panel
+      [area]="selectedArea()"
+      [history]="selectedAreaHistory()"
+      (closePanel)="closeDetails()"
+      (analyze)="analyzeArea($event)"
+      (exportData)="exportArea($event)"
+    />
+  </mat-drawer>
+
+  <mat-drawer-content>
+    <section class="map-workspace">
+      <aside class="control-rail" aria-label="Controlli mappa">
+        <app-map-search [areas]="areas()" (areaSelected)="selectArea($event)" />
+        <app-layer-panel
+          [layers]="layers()"
+          [compact]="true"
+          (layerToggled)="updateLayer($event)"
+          (opacityChanged)="updateOpacity($event)"
+        />
+        <details class="water-card">
+          <summary>{{ 'WATER.TITLE' | translate }}</summary>
+          @if (waterLoading()) {
+            <p role="status">{{ 'WATER.LOADING' | translate }}</p>
+          } @else if (waterError()) {
+            <p role="alert">{{ 'WATER.ERROR' | translate }}</p>
+          } @else {
+            <label>
+              {{ 'WATER.ZONE' | translate }}
+              <select [value]="waterZone()" (change)="selectWaterZone($event)">
+                @for (zone of waterZones(); track zone) {
+                  <option [value]="zone">{{ zone }}</option>
+                }
+              </select>
+            </label>
+            <p class="water-note">
+              {{ 'WATER.NOTE' | translate }}
+            </p>
+            <div class="water-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">{{ 'WATER.PARAMETER' | translate }}</th>
+                    <th scope="col">{{ 'WATER.VALUE' | translate }}</th>
+                    <th scope="col">{{ 'WATER.LIMIT' | translate }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (row of filteredWaterRows(); track row.parametroMisurato) {
+                    <tr>
+                      <th scope="row">{{ row.parametroMisurato }}</th>
+                      <td>{{ row.valoreRilevato }} {{ row.unitaMisura }}</td>
+                      <td>{{ row.limitiLegge || '—' }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          }
+        </details>
+      </aside>
+
+      <div class="map-stage">
+        @if (loading()) {
+          <div class="loading-overlay" role="status">
+            <mat-spinner diameter="36" />
+            <span>{{ 'COMMON.LOADING' | translate }}</span>
+          </div>
+        }
+
+        <app-map-view
+          [areas]="areas()"
+          [layers]="layers()"
+          [sensors]="sensors()"
+          [selectedArea]="selectedArea()"
+          (areaSelected)="selectArea($event)"
+          (zoomChanged)="updateZoom($event)"
+          (centerChanged)="updateCenter($event)"
+        />
+      </div>
+    </section>
+  </mat-drawer-content>
+</mat-drawer-container>

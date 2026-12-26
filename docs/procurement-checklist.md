@@ -1,0 +1,28 @@
+# Checklist procurement
+
+- soggetto fornitore;
+- P.IVA/società;
+- Poteri firma;
+- visura;
+- DURC;
+- Iscrizioni;
+- indirizzi PEC;
+- titolare reale;
+- conflitti;
+- dichiarazioni;
+- capitolato;
+- prezzi;
+- IVA;
+- cassa;
+- SLA;
+- supporto;
+- privacy;
+- sicurezza;
+- accessibilità;
+- proprietà IP;
+- open-source;
+- deliverable;
+- collaudo;
+- fatturazione;
+- pagamenti;
+- exit.

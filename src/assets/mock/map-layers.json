@@ -1,0 +1,163 @@
+[
+  {
+    "id": "air-quality-zones",
+    "name": "Zone qualità aria",
+    "labelKey": "LAYERS.AIR_QUALITY_ZONES",
+    "type": "geojson",
+    "metricKey": "aqi",
+    "visible": true,
+    "opacity": 0.72,
+    "configurable": false,
+    "description": "Poligoni urbani tematizzati per indice AQI"
+  },
+  {
+    "id": "sensors",
+    "name": "Centraline ambientali",
+    "labelKey": "LAYERS.MONITORING_STATIONS",
+    "type": "markers",
+    "visible": true,
+    "opacity": 1,
+    "configurable": false,
+    "description": "Punti di misura e sensori ambientali"
+  },
+  {
+    "id": "area-c",
+    "name": "Area C",
+    "labelKey": "LAYERS.AREA_C",
+    "type": "geojson",
+    "visible": true,
+    "opacity": 0.42,
+    "configurable": true,
+    "description": "Geometria ufficiale Area C"
+  },
+  {
+    "id": "area-b",
+    "name": "Area B",
+    "labelKey": "LAYERS.AREA_B",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 0.34,
+    "configurable": true,
+    "description": "Geometria ufficiale Area B"
+  },
+  {
+    "id": "area-b-gates",
+    "name": "Varchi Area B",
+    "labelKey": "LAYERS.AREA_B_GATES",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Punti ufficiali dei varchi Area B"
+  },
+  {
+    "id": "area-c-gates",
+    "name": "Varchi Area C",
+    "labelKey": "LAYERS.AREA_C_GATES",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Punti ufficiali dei varchi Area C"
+  },
+  {
+    "id": "roadworks",
+    "name": "Interventi segnalati sul suolo",
+    "labelKey": "LAYERS.ROADWORKS",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Avvisi DS925 nelle date previste; non sono chiusure certificate"
+  },
+  {
+    "id": "fountains",
+    "name": "Fontanelle",
+    "labelKey": "LAYERS.FOUNTAINS",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Posizioni DS502; non attestano funzionamento"
+  },
+  {
+    "id": "cool-spaces",
+    "name": "Spazi freschi",
+    "labelKey": "LAYERS.COOL_SPACES",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Selezione DS3018 di aree verdi; non censimento completo"
+  },
+  {
+    "id": "air-stations",
+    "name": "Stazioni qualità aria",
+    "labelKey": "LAYERS.AIR_STATIONS",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Stazioni DS484 e misure ARPA; dati non in tempo reale"
+  },
+  {
+    "id": "cycle-lanes",
+    "name": "Ciclabili",
+    "labelKey": "LAYERS.CYCLE_LANES",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 0.9,
+    "configurable": true,
+    "description": "Itinerari ciclabili ufficiali"
+  },
+  {
+    "id": "bikemi",
+    "name": "Stazioni BikeMi",
+    "labelKey": "LAYERS.BIKEMI",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Posizioni delle stazioni BikeMi"
+  },
+  {
+    "id": "metro",
+    "name": "Metro",
+    "labelKey": "LAYERS.METRO",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Stazioni della rete metropolitana ATM"
+  },
+  {
+    "id": "transit",
+    "name": "Trasporto di superficie",
+    "labelKey": "LAYERS.TRANSIT",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Fermate ATM di superficie"
+  },
+  {
+    "id": "charging",
+    "name": "Ricarica veicoli elettrici",
+    "labelKey": "LAYERS.CHARGING",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Colonnine ufficiali; disponibilità non garantita"
+  },
+  {
+    "id": "parking",
+    "name": "Parcheggi",
+    "labelKey": "LAYERS.PARKING",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 1,
+    "configurable": true,
+    "description": "Localizzazioni di parcheggi pubblici"
+  }
+]

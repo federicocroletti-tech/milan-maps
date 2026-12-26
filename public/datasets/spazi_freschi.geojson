@@ -1,0 +1,1285 @@
+{
+    "type": "FeatureCollection",
+    "name": "ds3018_spazi_aperti",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Parco Don Giussani",
+                "Orari": "accesso libero",
+                "Ingresso": "via Solari, via Montevideo",
+                "LONG_X_4326": 9.165683,
+                "LAT_Y_4326": 45.458243,
+                "Location": "(45.458243, 9.165683)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.165683,
+                    45.458243
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Giardino Paolo Scrofani",
+                "Orari": "accesso libero",
+                "Ingresso": "Viale Giovanni da Cermenate",
+                "LONG_X_4326": 9.18172,
+                "LAT_Y_4326": 45.43767,
+                "Location": "(45.43767, 9.18172)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.18172,
+                    45.43767
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Area verde in Via San Dionigi",
+                "Orari": "accesso libero",
+                "Ingresso": "Via San Dionigi, via Pismonte",
+                "LONG_X_4326": 9.216661,
+                "LAT_Y_4326": 45.435853,
+                "Location": "(45.435853, 9.216661)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.216661,
+                    45.435853
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Parco delle Favole",
+                "Orari": "accesso libero",
+                "Ingresso": "via Fermi, via Cavalletto",
+                "LONG_X_4326": 9.177684,
+                "LAT_Y_4326": 45.513744,
+                "Location": "(45.513744, 9.177684)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.177684,
+                    45.513744
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Giardinetti di Piazzale Farina",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Salvatore Farina",
+                "LONG_X_4326": 9.199941,
+                "LAT_Y_4326": 45.498548,
+                "Location": "(45.498548, 9.199941)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.199941,
+                    45.498548
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Parco Nicolò Savarino",
+                "Orari": "Maggio: 6:30-20:00. Giugno, Luglio ed Agosto: 6:30-22:00. Settembre: 6:30-21:00",
+                "Ingresso": "via Livigno, via Guerzoni",
+                "LONG_X_4326": 9.177795,
+                "LAT_Y_4326": 45.499396,
+                "Location": "(45.499396, 9.177795)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.177795,
+                    45.499396
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Parco Panza",
+                "Orari": "accesso libero",
+                "Ingresso": "via Ernesto Breda",
+                "LONG_X_4326": 9.222595,
+                "LAT_Y_4326": 45.521762,
+                "Location": "(45.521762, 9.222595)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.222595,
+                    45.521762
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Area verde in Via G. Carnovali",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Giovanni Carnovali",
+                "LONG_X_4326": 9.2307,
+                "LAT_Y_4326": 45.511333,
+                "Location": "(45.511333, 9.2307)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.2307,
+                    45.511333
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 3,
+                "Nome Parco": "Viale delle Rimembranze di Lambrate",
+                "Orari": "accesso libero",
+                "Ingresso": "Viale delle Rimembranze di Lambrate, via Console Flaminio, via Muzio Scevola",
+                "LONG_X_4326": 9.241315,
+                "LAT_Y_4326": 45.482514,
+                "Location": "(45.482514, 9.241315)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.241315,
+                    45.482514
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Giardino Luigi Marangoni",
+                "Orari": "accesso libero",
+                "Ingresso": "piazza Axum, via Don Gnocchi",
+                "LONG_X_4326": 9.122036,
+                "LAT_Y_4326": 45.474662,
+                "Location": "(45.474662, 9.122036)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.122036,
+                    45.474662
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Area verde in via P. Bottoni",
+                "Orari": "accesso libero",
+                "Ingresso": "via Piero Bottoni",
+                "LONG_X_4326": 9.209003,
+                "LAT_Y_4326": 45.427626,
+                "Location": "(45.427626, 9.209003)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.209003,
+                    45.427626
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Piazzale Gabrio Rosa",
+                "Orari": "accesso libero",
+                "Ingresso": "Gabrio Rosa",
+                "LONG_X_4326": 9.223843,
+                "LAT_Y_4326": 45.437186,
+                "Location": "(45.437186, 9.223843)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.223843,
+                    45.437186
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Area verde in Piazza Napoli",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazza Napoli",
+                "LONG_X_4326": 9.153275,
+                "LAT_Y_4326": 45.452835,
+                "Location": "(45.452835, 9.153275)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.153275,
+                    45.452835
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Giardino Oriana Fallaci",
+                "Orari": "da maggio a settembre:  tutti i giorni 7:00-22:00",
+                "Ingresso": "via Quadronno, via Crivelli",
+                "LONG_X_4326": 9.194247,
+                "LAT_Y_4326": 45.453772,
+                "Location": "(45.453772, 9.194247)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.194247,
+                    45.453772
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Via Bonfadini e Via Sordello",
+                "Orari": "accesso libero",
+                "Ingresso": "via Bonfadini, via Sordello",
+                "LONG_X_4326": 9.245474,
+                "LAT_Y_4326": 45.444514,
+                "Location": "(45.444514, 9.245474)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.245474,
+                    45.444514
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Area verde in via G. Ripamonti",
+                "Orari": "accesso libero",
+                "Ingresso": "via Giuseppe Ripamonti",
+                "LONG_X_4326": 9.203972,
+                "LAT_Y_4326": 45.424778,
+                "Location": "(45.424778, 9.203972)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.203972,
+                    45.424778
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Parco Valentino Bompiani",
+                "Orari": "accesso libero",
+                "Ingresso": "via Carlo Linneo, viale Luca Comerio",
+                "LONG_X_4326": 9.164371,
+                "LAT_Y_4326": 45.477397,
+                "Location": "(45.477397, 9.164371)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.164371,
+                    45.477397
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Area verde in Piazzale Selinunte",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Selinunte",
+                "LONG_X_4326": 9.137262,
+                "LAT_Y_4326": 45.472051,
+                "Location": "(45.472051, 9.137262)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.137262,
+                    45.472051
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Parco Guido Vergani",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Guido d’Arezzo, via Pallavicino",
+                "LONG_X_4326": 9.160399,
+                "LAT_Y_4326": 45.470187,
+                "Location": "(45.470187, 9.160399)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.160399,
+                    45.470187
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Area verde in Via Dora Baltea",
+                "Orari": "accesso libero",
+                "Ingresso": "via Dora Baltea, via Oroboni",
+                "LONG_X_4326": 9.167161,
+                "LAT_Y_4326": 45.528426,
+                "Location": "(45.528426, 9.167161)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.167161,
+                    45.528426
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Area verde in Piazza Agrippa",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazza Agrippa",
+                "LONG_X_4326": 9.183807,
+                "LAT_Y_4326": 45.433496,
+                "Location": "(45.433496, 9.183807)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.183807,
+                    45.433496
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Parco Pirelli",
+                "Orari": "accesso libero",
+                "Ingresso": "via Enrico Caviglia",
+                "LONG_X_4326": 9.229775,
+                "LAT_Y_4326": 45.442723,
+                "Location": "(45.442723, 9.229775)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.229775,
+                    45.442723
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Piazzale Martini",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Martini",
+                "LONG_X_4326": 9.220122,
+                "LAT_Y_4326": 45.45718,
+                "Location": "(45.45718, 9.220122)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.220122,
+                    45.45718
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Giardino Antonio Maglio",
+                "Orari": "accesso libero",
+                "Ingresso": "Viale Fulvio Testi",
+                "LONG_X_4326": 9.210399,
+                "LAT_Y_4326": 45.524585,
+                "Location": "(45.524585, 9.210399)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.210399,
+                    45.524585
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Area verde in Piazzale Crivellone",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Crivellone, via Giuseppe Pellizza da Volpedo",
+                "LONG_X_4326": 9.146406,
+                "LAT_Y_4326": 45.472443,
+                "Location": "(45.472443, 9.146406)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.146406,
+                    45.472443
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Giardino Sergio Ramelli",
+                "Orari": "Da Maggio a Ottobre: tutti i giorni 7:00-21:00",
+                "Ingresso": "via Bronzino, via Pinturicchio",
+                "LONG_X_4326": 9.117421,
+                "LAT_Y_4326": 45.493191,
+                "Location": "(45.493191, 9.117421)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.117421,
+                    45.493191
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Giardino Aldo Protti",
+                "Orari": "accesso libero",
+                "Ingresso": "piazza Carbonari",
+                "LONG_X_4326": 9.1988,
+                "LAT_Y_4326": 45.491652,
+                "Location": "(45.491652, 9.1988)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.1988,
+                    45.491652
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Giardino della Villa Belgiojoso Bonaparte",
+                "Orari": "Da Maggio a Ottobre: tutti i giorni 9:00-19:00 ",
+                "Ingresso": "via Palestro",
+                "LONG_X_4326": 9.198883,
+                "LAT_Y_4326": 45.472245,
+                "Location": "(45.472245, 9.198883)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.198883,
+                    45.472245
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Area verde in Largo Giambellino",
+                "Orari": "accesso libero",
+                "Ingresso": "Largo Giambellino",
+                "LONG_X_4326": 9.135206,
+                "LAT_Y_4326": 45.446942,
+                "Location": "(45.446942, 9.135206)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.135206,
+                    45.446942
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Area verde in Via Lorenzo Perosi",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Lorenzo Perosi, via Pietro Rondoni, Via Pompeo Neri",
+                "LONG_X_4326": 9.143774,
+                "LAT_Y_4326": 45.455693,
+                "Location": "(45.455693, 9.143774)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.143774,
+                    45.455693
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Via Carlo Garavaglia",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Alessandro Mazzucotelli, Via Carlo Garavaglia",
+                "LONG_X_4326": 9.246095,
+                "LAT_Y_4326": 45.461533,
+                "Location": "(45.461533, 9.246095)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.246095,
+                    45.461533
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Via Mecenate",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Mecenate",
+                "LONG_X_4326": 9.253437,
+                "LAT_Y_4326": 45.448631,
+                "Location": "(45.448631, 9.253437)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.253437,
+                    45.448631
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Via M.F. Quintiliano",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Marco Fabio Quintiliano, Viale Ungheria",
+                "LONG_X_4326": 9.250278,
+                "LAT_Y_4326": 45.447374,
+                "Location": "(45.447374, 9.250278)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.250278,
+                    45.447374
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Piazza Insubria",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazza Insubria",
+                "LONG_X_4326": 9.220544,
+                "LAT_Y_4326": 45.452993,
+                "Location": "(45.452993, 9.220544)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.220544,
+                    45.452993
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Giardino Franca Helg",
+                "Orari": "accesso libero",
+                "Ingresso": "Viale Ortles",
+                "LONG_X_4326": 9.211269,
+                "LAT_Y_4326": 45.440759,
+                "Location": "(45.440759, 9.211269)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.211269,
+                    45.440759
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Parco Monte Stella",
+                "Orari": "accesso libero",
+                "Ingresso": "via Cimabue, via Isernia",
+                "LONG_X_4326": 9.130492,
+                "LAT_Y_4326": 45.489866,
+                "Location": "(45.489866, 9.130492)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.130492,
+                    45.489866
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Parco di Villa Scheibler",
+                "Orari": "Tutti i giorni 6:30-00:00",
+                "Ingresso": "via Lessona, via Anderloni",
+                "LONG_X_4326": 9.135222,
+                "LAT_Y_4326": 45.516356,
+                "Location": "(45.516356, 9.135222)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.135222,
+                    45.516356
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 3,
+                "Nome Parco": "Area verde in Via Morgagni",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Giovanni Battista Morgagni",
+                "LONG_X_4326": 9.212902,
+                "LAT_Y_4326": 45.478765,
+                "Location": "(45.478765, 9.212902)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.212902,
+                    45.478765
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Parco Trotter",
+                "Orari": "Aprile-Giugno: dal lunedì al venerdì 16:30-21:00, sabato e domenica 7:00-21:00. Luglio: dal lunedì al venerdì 16:30-22:00, sabato e domenica 7:00-22:00. Agosto: tutti i giorni 7:00-22:00",
+                "Ingresso": "via Giacosa, via Padova",
+                "LONG_X_4326": 9.225442,
+                "LAT_Y_4326": 45.494077,
+                "Location": "(45.494077, 9.225442)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.225442,
+                    45.494077
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Giardino Mario Capponi",
+                "Orari": "accesso libero",
+                "Ingresso": "vie Aicardo, Boeri, Giovanni da Cermenate, Piazza Caduti del Lavoro",
+                "LONG_X_4326": 9.185424,
+                "LAT_Y_4326": 45.439245,
+                "Location": "(45.439245, 9.185424)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.185424,
+                    45.439245
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Area verde in Via Mario Borsa",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Mario Borsa",
+                "LONG_X_4326": 9.097198,
+                "LAT_Y_4326": 45.502859,
+                "Location": "(45.502859, 9.097198)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.097198,
+                    45.502859
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Area verde in Via Adelaide Coari",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Adelaide Coari",
+                "LONG_X_4326": 9.197447,
+                "LAT_Y_4326": 45.434809,
+                "Location": "(45.434809, 9.197447)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.197447,
+                    45.434809
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 5,
+                "Nome Parco": "Parco Alessandrina Ravizza",
+                "Orari": "accesso libero",
+                "Ingresso": "viale Toscana, via Bocconi",
+                "LONG_X_4326": 9.192121,
+                "LAT_Y_4326": 45.447806,
+                "Location": "(45.447806, 9.192121)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.192121,
+                    45.447806
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Parco in memoria delle Vittime Italiane nei Gulag",
+                "Orari": "accesso libero",
+                "Ingresso": "via Valsesia",
+                "LONG_X_4326": 9.096851,
+                "LAT_Y_4326": 45.455175,
+                "Location": "(45.455175, 9.096851)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.096851,
+                    45.455175
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Parco di Baggio",
+                "Orari": "accesso libero",
+                "Ingresso": "via Anselmo da Baggio",
+                "LONG_X_4326": 9.090036,
+                "LAT_Y_4326": 45.463875,
+                "Location": "(45.463875, 9.090036)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.090036,
+                    45.463875
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 3,
+                "Nome Parco": "Giardino Giulio Polotti",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazza Aspromonte",
+                "LONG_X_4326": 9.220444,
+                "LAT_Y_4326": 45.483879,
+                "Location": "(45.483879, 9.220444)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.220444,
+                    45.483879
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Giardini Italo Pietra",
+                "Orari": "accesso libero",
+                "Ingresso": "Corso Indipendenza, via Bronzetti",
+                "LONG_X_4326": 9.21451,
+                "LAT_Y_4326": 45.467832,
+                "Location": "(45.467832, 9.21451)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.21451,
+                    45.467832
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Area verde in Piazzale Damiano Chiesa",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Damiano Chiesa",
+                "LONG_X_4326": 9.155931,
+                "LAT_Y_4326": 45.484247,
+                "Location": "(45.484247, 9.155931)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.155931,
+                    45.484247
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Area verde in Viale Caterina da Forlì",
+                "Orari": "accesso libero",
+                "Ingresso": "Viale Caterina da Forlì",
+                "LONG_X_4326": 9.146667,
+                "LAT_Y_4326": 45.459698,
+                "Location": "(45.459698, 9.146667)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.146667,
+                    45.459698
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 8,
+                "Nome Parco": "Parco Giovanni Testori",
+                "Orari": "accesso libero",
+                "Ingresso": "via degli Ailanti, via dei Frassini, via delle Querce, viale dei Pioppi",
+                "LONG_X_4326": 9.154943,
+                "LAT_Y_4326": 45.497977,
+                "Location": "(45.497977, 9.154943)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.154943,
+                    45.497977
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Parco Sempione 1",
+                "Orari": "Da Aprile a Settembre: tutti i giorni 6:00-00:00",
+                "Ingresso": "via Pagano, via Bertani, Piazza Castello, viale Elvezia, viale Milton, viale Gladio, viale Alemagna e viale Legnano. Via Principe Eugenio e Via Ammiraglio Caracciolo",
+                "LONG_X_4326": 9.175712,
+                "LAT_Y_4326": 45.47121,
+                "Location": "(45.47121, 9.175712)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.175712,
+                    45.47121
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Parco Sempione 2",
+                "Orari": "Da aprile a settembre: tutti i giorni 6:00-00:00",
+                "Ingresso": "via Pagano, via Bertani, Piazza Castello, viale Elvezia, viale Milton, viale Gladio, viale Alemagna e viale Legnano. Via Principe Eugenio e Via Ammiraglio Caracciolo",
+                "LONG_X_4326": 9.174372,
+                "LAT_Y_4326": 45.476112,
+                "Location": "(45.476112, 9.174372)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.174372,
+                    45.476112
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Parco Sempione 3",
+                "Orari": "Da aprile a settembre: tutti i giorni 6:00-00:00",
+                "Ingresso": "via Pagano, via Bertani, Piazza Castello, viale Elvezia, viale Milton, viale Gladio, viale Alemagna e viale Legnano. Via Principe Eugenio e Via Ammiraglio Caracciolo",
+                "LONG_X_4326": 9.180154,
+                "LAT_Y_4326": 45.473384,
+                "Location": "(45.473384,9.180154)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.180154,
+                    45.473384
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Area verde in Piazzale Libia",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazzale Libia",
+                "LONG_X_4326": 9.208982,
+                "LAT_Y_4326": 45.454783,
+                "Location": "(45.454783, 9.208982)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.208982,
+                    45.454783
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Giardino Franco Basaglia",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Ippocrate, Via Ettore Ciccotti",
+                "LONG_X_4326": 9.164276,
+                "LAT_Y_4326": 45.52214,
+                "Location": "(45.52214, 9.164276)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.164276,
+                    45.52214
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 7,
+                "Nome Parco": "Area verde in Piazza Po",
+                "Orari": "accesso libero",
+                "Ingresso": "Piazza Po",
+                "LONG_X_4326": 9.157618,
+                "LAT_Y_4326": 45.462013,
+                "Location": "(45.462013, 9.157618)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.157618,
+                    45.462013
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Pioppeto Bovisasca",
+                "Orari": "accesso libero",
+                "Ingresso": "via Bovisasca",
+                "LONG_X_4326": 9.156448,
+                "LAT_Y_4326": 45.517137,
+                "Location": "(45.517137, 9.156448)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.156448,
+                    45.517137
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Giardino Vincenzo Muccioli",
+                "Orari": "accesso libero",
+                "Ingresso": "via Cola di Rienzo, via Stendhal",
+                "LONG_X_4326": 9.159146,
+                "LAT_Y_4326": 45.455502,
+                "Location": "(45.455502, 9.159146)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.159146,
+                    45.455502
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Area verde in Via Tortona",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Tortona",
+                "LONG_X_4326": 9.156378,
+                "LAT_Y_4326": 45.450142,
+                "Location": "(45.450142, 9.156378)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.156378,
+                    45.450142
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 1,
+                "Nome Parco": "Parco Indro Montanelli",
+                "Orari": "Da aprile a settembre: tutti i giorni 6:00-00:00",
+                "Ingresso": "via Palestro, corso Venezia",
+                "LONG_X_4326": 9.198005,
+                "LAT_Y_4326": 45.47539,
+                "Location": "(45.47539, 9.198005)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.198005,
+                    45.47539
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 3,
+                "Nome Parco": "Parco Lambro 1",
+                "Orari": "accesso libero",
+                "Ingresso": "via Feltre, via Casiraghi",
+                "LONG_X_4326": 9.252496,
+                "LAT_Y_4326": 45.498187,
+                "Location": "(45.498187, 9.252496)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.252496,
+                    45.498187
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 3,
+                "Nome Parco": "Parco Lambro 2",
+                "Orari": "accesso libero",
+                "Ingresso": "via Feltre, via Casiraghi",
+                "LONG_X_4326": 9.249514,
+                "LAT_Y_4326": 45.498312,
+                "Location": "(45.498312, 9.249514)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.249514,
+                    45.498312
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 2,
+                "Nome Parco": "Area verde in Via Paolo Giacometti",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Paolo Giacometti",
+                "LONG_X_4326": 9.219682,
+                "LAT_Y_4326": 45.513548,
+                "Location": "(45.513548, 9.219682)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.219682,
+                    45.513548
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Parco Nord",
+                "Orari": "accesso libero",
+                "Ingresso": "viale Fulvio Testi, viale Enrico Fermi, via Giancarlo Clerici",
+                "LONG_X_4326": 9.183032,
+                "LAT_Y_4326": 45.525213,
+                "Location": "(45.525213, 9.183032)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.183032,
+                    45.525213
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 6,
+                "Nome Parco": "Area verde in Via San Paolino",
+                "Orari": "accesso libero",
+                "Ingresso": "Via San Paolino",
+                "LONG_X_4326": 9.163501,
+                "LAT_Y_4326": 45.430102,
+                "Location": "(45.430102, 9.163501)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.163501,
+                    45.430102
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 9,
+                "Nome Parco": "Parco Via Fermi Via Valeggio",
+                "Orari": "accesso libero",
+                "Ingresso": "Via Fermi, Via Valeggio",
+                "LONG_X_4326": 9.180887,
+                "LAT_Y_4326": 45.506868,
+                "Location": "(45.506868, 9.180887)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.180887,
+                    45.506868
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Municipio": 4,
+                "Nome Parco": "Parco Forlanini",
+                "Orari": "accesso libero",
+                "Ingresso": "via Salesina",
+                "LONG_X_4326": 9.264997,
+                "LAT_Y_4326": 45.464621,
+                "Location": "(45.464621, 9.264997)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    9.264997,
+                    45.464621
+                ]
+            }
+        }
+    ]
+}

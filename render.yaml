@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: milan-maps
+    runtime: static
+    plan: free
+    buildCommand: npm ci --legacy-peer-deps && npm run build
+    staticPublishPath: ./dist/milan-maps/browser
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
