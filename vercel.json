@@ -1,7 +1,4 @@
 {
-  "framework": "angular",
-  "buildCommand": "npm ci --legacy-peer-deps && npm run build",
-  "outputDirectory": "dist/milan-maps/browser",
   "rewrites": [
     {
       "source": "/(.*)",
