@@ -31,6 +31,16 @@
     "description": "Geometria ufficiale Area C"
   },
   {
+    "id": "nil",
+    "name": "NIL",
+    "labelKey": "LAYERS.NIL",
+    "type": "geojson",
+    "visible": false,
+    "opacity": 0.42,
+    "configurable": true,
+    "description": "Confini ufficiali dei 88 Nuclei d'Identita Locale vigenti"
+  },
+  {
     "id": "area-b",
     "name": "Area B",
     "labelKey": "LAYERS.AREA_B",

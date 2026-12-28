@@ -3,6 +3,21 @@
   "generatedAt": "2026-12-25",
   "entries": [
     {
+      "file": "nil_vigenti.geojson",
+      "format": "GeoJSON",
+      "sourceId": "DS964",
+      "sha256": "780DFB9B3D18B11FD905E53C7FAF634C2FDDE76D057362DA47E41505B66CCD4D",
+      "acquiredAt": "2026-12-28",
+      "sourceUpdatedAt": "2026-12-28",
+      "datasetUrl": "https://dati.comune.milano.it/dataset/e8e765fc-d882-40b8-95d8-16ff3d39eb7c",
+      "resourceUrl": "https://dati.comune.milano.it/dataset/e8e765fc-d882-40b8-95d8-16ff3d39eb7c/resource/9c4e0776-56fc-4f3d-8a90-f4992a3be426/download/ds964_nil_wm.geojson",
+      "updateFrequency": "on PGT updates",
+      "license": "CC BY 4.0",
+      "reviewStatus": "verified-official-download",
+      "verifiedAt": "2026-12-28",
+      "verification": "official-resource-sha256-match"
+    },
+    {
       "file": "fontanelle.geojson",
       "format": "GeoJSON",
       "sourceId": "DS502",

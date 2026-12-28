@@ -254,6 +254,7 @@ export class MapViewComponent implements AfterViewInit, OnChanges, OnDestroy {
     const activeConfig: Record<string, { file: string; color: string }> = {
       'area-c': { file: 'ztl.geojson', color: '#9b4dca' },
       'area-b': { file: 'sosta_ambiti.geojson', color: '#d97706' },
+      nil: { file: 'nil_vigenti.geojson', color: '#2563eb' },
       'area-b-gates': { file: 'varchi_area_b.geojson', color: '#2563eb' },
       'area-c-gates': { file: 'varchi_area_c.geojson', color: '#7c3aed' },
       roadworks: { file: 'interventi_suolo.geojson', color: '#dc2626' },
@@ -348,9 +349,17 @@ export class MapViewComponent implements AfterViewInit, OnChanges, OnDestroy {
   }
 
   private getCivicFeatureTitle(layerId: string, properties: Record<string, unknown>): string {
+    if (layerId === 'nil') {
+      const id = properties['ID_NIL'];
+      const name = properties['NIL'];
+      if (typeof name === 'string' && name.trim()) {
+        return `NIL ${String(id)} - ${name.trim()}`;
+      }
+    }
     const names: Record<string, string> = {
       roadworks: 'Intervento segnalato sul suolo',
       fountains: 'Fontanella',
+      nil: 'Nucleo d’Identità Locale',
       'cool-spaces': 'Spazio fresco',
       'air-stations': 'Stazione qualità dell’aria',
       bikemi: 'Stazione BikeMi',
@@ -370,6 +379,16 @@ export class MapViewComponent implements AfterViewInit, OnChanges, OnDestroy {
   }
 
   private getCivicFeatureDetails(layerId: string, properties: Record<string, unknown>): string {
+    if (layerId === 'nil') {
+      const validFrom = properties['Valido_dal'];
+      const validUntil = properties['Valido_al'];
+      const source = properties['Fonte'];
+      return [
+        validFrom ? `Valido dal ${String(validFrom)}` : '',
+        validUntil ? `Stato: ${String(validUntil)}` : '',
+        source ? `Fonte: ${String(source)}` : '',
+      ].filter(Boolean).join(' · ');
+    }
     if (layerId === 'roadworks') {
       return 'Avviso indicativo; non conferma una chiusura stradale certificata.';
     }
